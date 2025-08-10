@@ -1,0 +1,13 @@
+table{
+    border-collapse: collapse;
+    text-align: center;
+    background-color: aquamarine;
+
+}
+
+tr:nth-child(Even){
+    background-color: antiquewhite;
+}
+tr:nth-child(Odd){
+    background-color: bisque;}
+    
